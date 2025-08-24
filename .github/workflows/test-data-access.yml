@@ -2,6 +2,7 @@ name: ci-data-access
 'on':
   push:
     paths:
+    - pyproject.toml
     - .github/workflows/test-data-access.yml
     - src/libs/data-access/pyproject.toml
     - src/libs/data-access/src

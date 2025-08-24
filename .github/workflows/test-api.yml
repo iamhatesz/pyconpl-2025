@@ -2,6 +2,7 @@ name: ci-api
 'on':
   push:
     paths:
+    - pyproject.toml
     - .github/workflows/test-api.yml
     - src/apps/api/pyproject.toml
     - src/apps/api/src

@@ -2,6 +2,7 @@ name: ci-data-models
 'on':
   push:
     paths:
+    - pyproject.toml
     - .github/workflows/test-data-models.yml
     - src/libs/data-models/pyproject.toml
     - src/libs/data-models/src

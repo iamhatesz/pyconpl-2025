@@ -2,6 +2,7 @@ name: ci-dashboard
 'on':
   push:
     paths:
+    - pyproject.toml
     - .github/workflows/test-dashboard.yml
     - src/apps/dashboard/pyproject.toml
     - src/apps/dashboard/src

@@ -23,6 +23,7 @@ def generate_ci_job(
     workspace_dep_paths: list[Path],
 ) -> dict[str, Any]:
     paths = [
+        _relative_to_project_root(PROJECT_ROOT / "pyproject.toml"),
         _relative_to_project_root(WORKFLOWS_ROOT / f"test-{root.name}.yml"),
         _relative_to_project_root(root / "pyproject.toml"),
         _relative_to_project_root(root / "src"),

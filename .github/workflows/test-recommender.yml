@@ -2,6 +2,7 @@ name: ci-recommender
 'on':
   push:
     paths:
+    - pyproject.toml
     - .github/workflows/test-recommender.yml
     - src/libs/recommender/pyproject.toml
     - src/libs/recommender/src
