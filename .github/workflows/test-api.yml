@@ -8,6 +8,8 @@ name: ci-api
     - src/apps/api/tests
     - src/libs/data-access/pyproject.toml
     - src/libs/data-access/src
+    - src/libs/data-models/pyproject.toml
+    - src/libs/data-models/src
 env:
   PACKAGE_ROOT: src/apps/api
   PACKAGE_NAME: api
