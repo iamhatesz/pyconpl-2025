@@ -23,3 +23,10 @@ build-backend = "uv_build"
 [tool.uv.sources]
 data-access = { workspace = true }
 recommender = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "deptry>=0.23.1",
+    "pytest>=8.4.1",
+    "ruff>=0.12.10",
+]
