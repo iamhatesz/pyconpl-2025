@@ -1,0 +1,22 @@
+[project]
+name = "dashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tomasz Wrona", email = "tomasz@cast.ai" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "data-access",
+    "pandas>=2.3.2",
+    "pydantic>=2.11.7",
+    "streamlit>=1.48.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.4,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+data-access = { workspace = true }

@@ -1,0 +1,25 @@
+[project]
+name = "recommendation-cli"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tomasz Wrona", email = "tomasz@cast.ai" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "data-access",
+    "recommender",
+    "typer>=0.16.1",
+]
+
+[project.scripts]
+regenerate-recommendations = "recommendation_cli.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.8.4,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+data-access = { workspace = true }
+recommender = { workspace = true }

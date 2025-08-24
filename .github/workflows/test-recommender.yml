@@ -1,0 +1,38 @@
+name: ci-recommender
+'on':
+  push:
+    paths:
+    - .github/workflows/test-recommender.yml
+    - src/libs/recommender/pyproject.toml
+    - src/libs/recommender/src
+    - src/libs/recommender/tests
+    - src/libs/data-models/pyproject.toml
+    - src/libs/data-models/src
+    - src/libs/data-access/pyproject.toml
+    - src/libs/data-access/src
+env:
+  PACKAGE_ROOT: src/libs/recommender
+  PACKAGE_NAME: recommender
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Install uv
+      uses: astral-sh/setup-uv@v5
+      with:
+        cache-dependency-glob: ${{env.PACKAGE_ROOT}}/pyproject.toml
+        cache-suffix: ${{env.PACKAGE_NAME}}-
+        enable-cache: 'true'
+    - name: Install Python
+      run: uv python install
+      working-directory: ${{env.PACKAGE_ROOT}}
+    - name: Install the project
+      run: uv sync --project ${PACKAGE_NAME} --all-extras --all-groups
+      working-directory: ${{env.PACKAGE_ROOT}}
+    - name: Dependency check
+      run: uv run deptry .
+      working-directory: ${{env.PACKAGE_ROOT}}
+    - name: Run tests
+      run: uv run pytest tests
+      working-directory: ${{env.PACKAGE_ROOT}}

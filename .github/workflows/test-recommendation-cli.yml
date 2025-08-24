@@ -1,0 +1,38 @@
+name: ci-recommendation-cli
+'on':
+  push:
+    paths:
+    - .github/workflows/test-recommendation-cli.yml
+    - src/apps/recommendation-cli/pyproject.toml
+    - src/apps/recommendation-cli/src
+    - src/apps/recommendation-cli/tests
+    - src/libs/data-access/pyproject.toml
+    - src/libs/data-access/src
+    - src/libs/recommender/pyproject.toml
+    - src/libs/recommender/src
+env:
+  PACKAGE_ROOT: src/apps/recommendation-cli
+  PACKAGE_NAME: recommendation-cli
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Install uv
+      uses: astral-sh/setup-uv@v5
+      with:
+        cache-dependency-glob: ${{env.PACKAGE_ROOT}}/pyproject.toml
+        cache-suffix: ${{env.PACKAGE_NAME}}-
+        enable-cache: 'true'
+    - name: Install Python
+      run: uv python install
+      working-directory: ${{env.PACKAGE_ROOT}}
+    - name: Install the project
+      run: uv sync --project ${PACKAGE_NAME} --all-extras --all-groups
+      working-directory: ${{env.PACKAGE_ROOT}}
+    - name: Dependency check
+      run: uv run deptry .
+      working-directory: ${{env.PACKAGE_ROOT}}
+    - name: Run tests
+      run: uv run pytest tests
+      working-directory: ${{env.PACKAGE_ROOT}}
