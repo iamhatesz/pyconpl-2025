@@ -5,12 +5,12 @@ name: ci-api
     - pyproject.toml
     - .github/workflows/test-api.yml
     - src/apps/api/pyproject.toml
-    - src/apps/api/src
-    - src/apps/api/tests
+    - src/apps/api/src/**
+    - src/apps/api/tests/**
     - src/libs/data-access/pyproject.toml
-    - src/libs/data-access/src
+    - src/libs/data-access/src/**
     - src/libs/data-models/pyproject.toml
-    - src/libs/data-models/src
+    - src/libs/data-models/src/**
 env:
   PACKAGE_ROOT: src/apps/api
   PACKAGE_NAME: api

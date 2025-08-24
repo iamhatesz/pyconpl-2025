@@ -5,10 +5,10 @@ name: ci-dashboard
     - pyproject.toml
     - .github/workflows/test-dashboard.yml
     - src/apps/dashboard/pyproject.toml
-    - src/apps/dashboard/src
-    - src/apps/dashboard/tests
+    - src/apps/dashboard/src/**
+    - src/apps/dashboard/tests/**
     - src/libs/data-access/pyproject.toml
-    - src/libs/data-access/src
+    - src/libs/data-access/src/**
 env:
   PACKAGE_ROOT: src/apps/dashboard
   PACKAGE_NAME: dashboard

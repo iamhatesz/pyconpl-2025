@@ -26,14 +26,14 @@ def generate_ci_job(
         _relative_to_project_root(PROJECT_ROOT / "pyproject.toml"),
         _relative_to_project_root(WORKFLOWS_ROOT / f"test-{root.name}.yml"),
         _relative_to_project_root(root / "pyproject.toml"),
-        _relative_to_project_root(root / "src"),
-        _relative_to_project_root(root / "tests"),
+        _relative_to_project_root(root / "src" / "**"),
+        _relative_to_project_root(root / "tests" / "**"),
     ]
     for workspace_dep_path in workspace_dep_paths:
         paths.extend(
             [
                 _relative_to_project_root(workspace_dep_path / "pyproject.toml"),
-                _relative_to_project_root(workspace_dep_path / "src"),
+                _relative_to_project_root(workspace_dep_path / "src" / "**"),
             ]
         )
 

@@ -5,12 +5,12 @@ name: ci-recommendation-cli
     - pyproject.toml
     - .github/workflows/test-recommendation-cli.yml
     - src/apps/recommendation-cli/pyproject.toml
-    - src/apps/recommendation-cli/src
-    - src/apps/recommendation-cli/tests
+    - src/apps/recommendation-cli/src/**
+    - src/apps/recommendation-cli/tests/**
     - src/libs/data-access/pyproject.toml
-    - src/libs/data-access/src
+    - src/libs/data-access/src/**
     - src/libs/recommender/pyproject.toml
-    - src/libs/recommender/src
+    - src/libs/recommender/src/**
 env:
   PACKAGE_ROOT: src/apps/recommendation-cli
   PACKAGE_NAME: recommendation-cli

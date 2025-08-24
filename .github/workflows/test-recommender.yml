@@ -5,12 +5,12 @@ name: ci-recommender
     - pyproject.toml
     - .github/workflows/test-recommender.yml
     - src/libs/recommender/pyproject.toml
-    - src/libs/recommender/src
-    - src/libs/recommender/tests
+    - src/libs/recommender/src/**
+    - src/libs/recommender/tests/**
     - src/libs/data-models/pyproject.toml
-    - src/libs/data-models/src
+    - src/libs/data-models/src/**
     - src/libs/data-access/pyproject.toml
-    - src/libs/data-access/src
+    - src/libs/data-access/src/**
 env:
   PACKAGE_ROOT: src/libs/recommender
   PACKAGE_NAME: recommender

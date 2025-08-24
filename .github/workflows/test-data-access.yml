@@ -5,10 +5,10 @@ name: ci-data-access
     - pyproject.toml
     - .github/workflows/test-data-access.yml
     - src/libs/data-access/pyproject.toml
-    - src/libs/data-access/src
-    - src/libs/data-access/tests
+    - src/libs/data-access/src/**
+    - src/libs/data-access/tests/**
     - src/libs/data-models/pyproject.toml
-    - src/libs/data-models/src
+    - src/libs/data-models/src/**
 env:
   PACKAGE_ROOT: src/libs/data-access
   PACKAGE_NAME: data-access

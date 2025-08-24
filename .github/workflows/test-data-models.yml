@@ -5,8 +5,8 @@ name: ci-data-models
     - pyproject.toml
     - .github/workflows/test-data-models.yml
     - src/libs/data-models/pyproject.toml
-    - src/libs/data-models/src
-    - src/libs/data-models/tests
+    - src/libs/data-models/src/**
+    - src/libs/data-models/tests/**
 env:
   PACKAGE_ROOT: src/libs/data-models
   PACKAGE_NAME: data-models
