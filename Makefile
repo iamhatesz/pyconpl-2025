@@ -1,8 +1,8 @@
 install:
-	uv sync --all-groups --all-extras --all-packages
+	uv sync --all-packages
 
 install-one:
-	uv sync --all-groups --all-extras --package=$(package)
+	uv sync --package=$(package)
 
 lock:
 	uv lock
