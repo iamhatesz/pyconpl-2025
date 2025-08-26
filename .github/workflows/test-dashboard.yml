@@ -1,6 +1,6 @@
 name: ci-dashboard
 'on':
-  push:
+  pull_request:
     paths:
     - pyproject.toml
     - .github/workflows/test-dashboard.yml

@@ -1,6 +1,6 @@
 name: ci-data-models
 'on':
-  push:
+  pull_request:
     paths:
     - pyproject.toml
     - .github/workflows/test-data-models.yml

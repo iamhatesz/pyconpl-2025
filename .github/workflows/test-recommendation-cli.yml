@@ -1,6 +1,6 @@
 name: ci-recommendation-cli
 'on':
-  push:
+  pull_request:
     paths:
     - pyproject.toml
     - .github/workflows/test-recommendation-cli.yml
