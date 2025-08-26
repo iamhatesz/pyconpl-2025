@@ -1,6 +1,6 @@
 name: ci-api
 'on':
-  push:
+  pull_request:
     paths:
     - pyproject.toml
     - .github/workflows/test-api.yml

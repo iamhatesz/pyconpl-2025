@@ -40,7 +40,7 @@ def generate_ci_job(
     return {
         "name": name,
         "on": {
-            "push": {
+            "pull_request": {
                 "paths": paths,
             }
         },
