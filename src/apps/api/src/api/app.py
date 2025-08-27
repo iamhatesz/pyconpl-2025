@@ -1,5 +1,3 @@
-import numpy as np
-
 from data_access.db import read_all_movies, read_all_users
 from data_models.movie import Movie
 from data_models.user import User
