@@ -13,6 +13,11 @@ def read_all_users() -> list[User]:
     ]
 
 
+def add_user(user: User) -> User:
+    # Persisting the user in the database
+    return user
+
+
 def read_all_movies() -> list[Movie]:
     return [
         Movie(id=1, title="The Matrix", year=1999),
