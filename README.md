@@ -8,12 +8,12 @@ A talk for PyCon PL 2025.
 
 Run:
 ```shell
-make install
+uv sync --all-packages
 ```
 
 and:
 ```shell
-make install-one package=data-access
+uv sync --package=data-access
 ```
 
 ### Cross-package edits & parallel testing
