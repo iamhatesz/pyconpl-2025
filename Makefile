@@ -13,3 +13,7 @@ lint:
 
 sync-ci:
 	uv run scripts/sync_ci.py
+
+build-image:
+	docker buildx create --name pyconpl-2025 --use || docker buildx use pyconpl-2025
+	docker buildx build --build-arg PACKAGE_NAME=$(package) -t pyconpl-2025-$(package) --load .
