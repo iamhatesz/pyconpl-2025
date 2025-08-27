@@ -6,6 +6,11 @@ from fastapi import FastAPI
 app = FastAPI()
 
 
+@app.get("/health")
+async def health() -> str:
+    return "OK"
+
+
 @app.get("/users")
 async def get_users() -> list[User]:
     return read_all_users()
