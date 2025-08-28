@@ -16,8 +16,3 @@ async def get_users() -> list[User]:
 @app.get("/movies")
 async def get_movies() -> list[Movie]:
     return read_all_movies()
-
-
-@app.get("/sum")
-async def get_sum() -> int:
-    return int(np.array([1, 2, 3]).sum())
