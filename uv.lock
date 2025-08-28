@@ -59,6 +59,7 @@ dependencies = [
     { name = "data-access" },
     { name = "data-models" },
     { name = "fastapi", extra = ["standard"] },
+    { name = "numpy" },
 ]
 
 [package.dev-dependencies]
@@ -73,6 +74,7 @@ requires-dist = [
     { name = "data-access", editable = "src/libs/data-access" },
     { name = "data-models", editable = "src/libs/data-models" },
     { name = "fastapi", extras = ["standard"], specifier = ">=0.116.1" },
+    { name = "numpy", specifier = ">=2.3.2" },
 ]
 
 [package.metadata.requires-dev]
