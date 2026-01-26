@@ -20,7 +20,7 @@ data-models = { workspace = true }
 
 [dependency-groups]
 dev = [
-    "deptry>=0.23.1",
+    "deptry>=0.24.0",
     "pytest>=8.4.1",
     "ruff>=0.12.10",
 ]
