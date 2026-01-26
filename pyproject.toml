@@ -19,6 +19,7 @@ members = [
 [dependency-groups]
 dev = [
     "loguru>=0.7.3",
+    "prek>=0.3.0",
     "ruff>=0.12.10",
     "typer>=0.16.1",
 ]
