@@ -61,3 +61,29 @@ def test_get_sum_returns_results(client: TestClient) -> None:
 Add `numpy`.
 
 Remove the new endpoint.
+
+### Build an image
+
+Run:
+
+```shell
+docker build -t pylodz-2026-api --build-arg PACKAGE_NAME=api .
+docker run -it pylodz-2026-api bash
+```
+
+Then:
+* show that only `.venv` is present:
+
+```shell
+cd /app
+ls -l
+cd .venv/lib/python3.13/site-packages
+```
+
+* show that our source code is part of `site-packages` 
+and only necessary dependencies are installed:
+```shell
+ls -l | grep api
+ls -l | grep fastapi
+ls -l | grep streamlit
+```
