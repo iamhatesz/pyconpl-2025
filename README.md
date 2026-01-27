@@ -16,6 +16,11 @@ and:
 uv sync --package=data-access
 ```
 
+Configure pre-commit hooks:
+```shell
+prek install
+```
+
 ### Cross-package edits & parallel testing
 
 Add to `src/libs/data-access/src/data_access/db.py`:
