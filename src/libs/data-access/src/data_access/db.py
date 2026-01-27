@@ -43,3 +43,8 @@ def read_all_recommendations() -> list[Recommendation]:
         Recommendation(user_id=5, movie_id=4),  # Ethan → The Godfather
         Recommendation(user_id=5, movie_id=10),  # Ethan → LOTR
     ]
+
+
+def add_user(user: User) -> User:
+    # Persisting the user in the database
+    return user
