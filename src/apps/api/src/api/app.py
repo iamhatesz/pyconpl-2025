@@ -14,3 +14,8 @@ async def get_users() -> list[User]:
 @app.get("/movies")
 async def get_movies() -> list[Movie]:
     return read_all_movies()
+
+
+@app.get("/health")
+async def health() -> str:
+    return "OK"
